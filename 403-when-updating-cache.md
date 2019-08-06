@@ -1,5 +1,3 @@
-# 403 error when updating cache
-
 This is commonly caused by Cloudflare security check.
 If you see a security check when surfing to [tldr.sh](https://tldr.sh/), submit it and copy the `__cfduid` and `cf_clearance` cookie and your browsers user-agent.
 
